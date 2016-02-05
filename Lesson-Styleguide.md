@@ -25,12 +25,12 @@ iex> case :ok do
 
 + Use `erlang` code blocks
 + Keep examples simple and too the point
-+ Use `1>` for shell prompt indication. For Example:
++ Use `number>` for shell prompt indication. For Example:
 
 ```erlang
 1> is_list('Example').
 false
-1> is_list("Example").
+2> is_list("Example").
 true
 ```
 
