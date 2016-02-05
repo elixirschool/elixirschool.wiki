@@ -21,7 +21,7 @@ iex> case :ok do
 "Hi"
 ```
 
-### Erlang & EShell Examples
+## Erlang & EShell Examples
 
 + Use `erlang` code blocks
 + Keep examples simple and too the point
