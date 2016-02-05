@@ -21,6 +21,20 @@ iex> case :ok do
 "Hi"
 ```
 
+### Erlang & EShell Examples
+
++ Use `erlang` code blocks
++ Keep examples simple and too the point
++ Use `1>` for shell prompt indication. For Example:
+
+```erlang
+1> is_list('Example').
+false
+1> is_list("Example").
+true
+```
+
+
 ## Terminal Output
 
 + Use `shell` code blocks
@@ -39,3 +53,7 @@ $ mix docs
 ```markdown
 + `@moduledoc` - For module level documentation.
 ```
+
+## Not sure?
+
+If you're not clear on something, please feel free to open an issue with the label **question**.
