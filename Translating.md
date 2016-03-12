@@ -12,8 +12,7 @@
   $ mkdir -p jp/lessons/{basics,advanced,specifics}
   ```
 
-1. Update `_config.yml` by including the 2 character code in `languages` and adding translations to `sections`:
-
+1. Update `_config.yml` by including the 2 character code in `languages` and adding translations to `sections` and `description`:
   ```md
   languages: ['en', 'jp']
   default_lang: en
@@ -23,6 +22,9 @@
       label:
         en: Basics
         jp: 基本
+  description:
+    en: Lessons about the Elixir programming language
+    pt: Lições sobre a linguagem de programação Elixir
   ```
 
 ## Translating A Lesson
