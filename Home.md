@@ -1,4 +1,4 @@
-Welcome to the Elixir School wiki!
+![elixirschool](https://pbs.twimg.com/profile_images/704708902760230912/uKQl21sv.jpg)
 
 ## Table of Contents
 
