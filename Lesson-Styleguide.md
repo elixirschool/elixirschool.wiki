@@ -24,7 +24,7 @@ iex> case :ok do
 ## Erlang & EShell Examples
 
 + Use `erlang` code blocks
-+ Keep examples simple and too the point
++ Keep examples simple and to the point
 + Use `number>` for shell prompt indication. For Example:
 
 ```erlang
