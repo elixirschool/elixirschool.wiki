@@ -5,6 +5,7 @@ In order to maintain consistency across all lessons and contributions, this guid
 + Use `elixir` code blocks
 + Keep examples simple when possible
 + Module definitions should not include the IEx prompt
++ References to functions should include the arity. For example, `Enum.map/2` instead of `Enum.map`.
 
 ## IEx Output
 
@@ -52,6 +53,16 @@ $ mix docs
 
 ```markdown
 + `@moduledoc` - For module level documentation.
+```
+
+## Formatting Headers 
+Please put one whitespace line before and after all markdown headers. 
+
+```markdown 
+
+## An Important Section in The Lesson 
+
+Here is some important information for you.
 ```
 
 ## Not sure?
